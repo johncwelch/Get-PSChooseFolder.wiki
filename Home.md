@@ -35,6 +35,8 @@ For Example, say the path you want to pass is: /Users/username/Pictures/Bill"s a
 
 Try to avoid this, but if you can't, then the order is "PowerShell escape the string so Powershell passes a Unix-escaped string to the Unix command". If it makes your head hurt, JOIN THE CLUB  
 
+ALSO IMPORTANT: avoid ~. It doesn't work. There's probably some escape magic that makes it work, but I'm too lazy to try to find it.  
+
 ### EXAMPLE
 Choose folder showing invisible folders:  
 `Get-ChooseFolder -showInvisibles $true`  
